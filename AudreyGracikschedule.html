@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Schedule</title>
+
+    <style>
+        /* TABLE STYLE */
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+            border: 3px solid #333;
+            background-color: #f9f9f9;
+        }
+
+        /* ALL CELLS */
+        td {
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* HEADERS */
+        th {
+            background-color: #2c3e50;
+            color: white;
+            padding: 12px;
+            font-size: 18px;
+        }
+
+        /* ROW STYLE (even rows) */
+        tr:nth-child(even) {
+            background-color: #e6f2ff;
+        }
+
+        /* ROW STYLE (odd rows) */
+        tr:nth-child(odd) {
+            background-color: #ffffff;
+        }
+
+        /* COLUMN STYLE (Time column) */
+        td.time {
+            font-weight: bold;
+            color: #2c3e50;
+            background-color: #d6eaf8;
+        }
+
+        /* COLUMN STYLE (Event column) */
+        td.event {
+            font-style: italic;
+        }
+
+        /* TITLE */
+        h1 {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>My Busy Day Schedule</h1>
+
+<table>
+
+    <tr>
+        <th>Time</th>
+        <th>Event</th>
+    </tr>
+
+    <tr>
+        <td class="time">6:30 AM</td>
+        <td class="event">Wake up and get ready</td>
+    </tr>
+
+    <tr>
+        <td class="time">7:00 AM</td>
+        <td class="event">Breakfast</td>
+    </tr>
+
+    <tr>
+        <td class="time">8:00 AM</td>
+        <td class="event">Go to school</td>
+    </tr>
+
+    <tr>
+        <td class="time">10:00 AM</td>
+        <td class="event">Math class</td>
+    </tr>
+
+    <tr>
+        <td class="time">12:00 PM</td>
+        <td class="event">Lunch break</td>
+    </tr>
+
+    <tr>
+        <td class="time">2:00 PM</td>
+        <td class="event">Science project work</td>
+    </tr>
+
+    <tr>
+        <td class="time">5:00 PM</td>
+        <td class="event">Go home</td>
+    </tr>
+
+    <tr>
+        <td class="time">7:00 PM</td>
+        <td class="event">Dinner and relax</td>
+    </tr>
+
+    <tr>
+        <td class="time">9:00 PM</td>
+        <td class="event">Homework / Study</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
